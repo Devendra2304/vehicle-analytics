@@ -1,0 +1,9 @@
+source-list:
+  - uri: "rtsp://127.0.0.1:8556/traffic"
+    sensor-id: VehicleCamera01
+    sensor-name: Traffic Camera
+
+source-config:
+  source-bin: "nvurisrcbin"
+  properties:
+    latency: 200

@@ -1,0 +1,14 @@
+[property]
+enable=1
+config-width=1920
+config-height=1080
+osd-mode=2
+display-font-size=14
+
+[line-crossing-stream-0]
+enable=1
+class-id=0
+line-crossing-Down=960;300;960;800;100;600;1820;600
+line-crossing-Up=960;800;960;300;100;600;1820;600
+extended=0
+mode=loose

@@ -1,0 +1,13 @@
+logLevel: info
+
+rtsp: true
+rtspAddress: :8556
+
+hls: true
+hlsAddress: :8890
+
+webrtc: false
+webrtcAddress: :8889
+
+paths:
+  all_others:
